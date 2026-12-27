@@ -1,0 +1,6 @@
+dados_anp/
+__pycache__/
+*.pyc
+exemplo_anp.csv
+precos_por_estado.png
+painel_combustiveis_brasil.html
